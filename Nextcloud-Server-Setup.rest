@@ -1,3 +1,7 @@
+.. role:: red
+
+An example of using :red:`interpreted text`
+
 # Raspbian Image
 * Use Raspbian Lite image or Raspbian with Desktop image if GUI is desired.
 * Add empty “ssh” file in boot partition (visible in Windows) to enable ssh for one boot.
