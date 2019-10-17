@@ -7,7 +7,7 @@
 
 To enable exfat:
 
-sudo apt-get install exfat-fuse exfat-utils
+sudo apt-get install <span style="color:red">exfat-fuse</span> exfat-utils
 
 VNC (Remote Desktop)
 
